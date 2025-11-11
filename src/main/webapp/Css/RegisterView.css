@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#register {
+    border-style: groove;
+    border-radius: 5px;
+    border-width: 2px;
+    height: fit-content;
+    width: fit-content;
+}
+
+#register-title {
+    text-align: center;
+}
+
+#fullname-div {
+    padding: 5px 40px;
+}
+
+#username-div {
+    padding: 5px 40px;
+}
+
+#password-div {
+    padding: 5px 40px;
+}
+
+#dateofbirth-div {
+    padding: 5px 40px;
+}
+
+#address-div {
+    padding: 5px 40px;
+}
+
+#phonenumber-div {
+    padding: 5px 40px;
+}
+
+#register-button {
+    text-align: end;
+    margin-right: 20px;
+    margin-top: 10px;
+}

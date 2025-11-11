@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#login-form {
+    border-style: groove;
+    border-radius: 5px;
+    border-width: 2px;
+    height: fit-content;
+    width: fit-content;
+}
+
+#login {
+    text-align: center;
+}
+
+#username-div {
+    padding: 5px 40px;
+}
+
+#password-div {
+    padding: 5px 40px;
+}
+
+#error {
+    justify-content: center;
+}
+
+#submit {
+    text-align: end;
+    margin-right: 20px;
+    margin-top: 10px;
+}
