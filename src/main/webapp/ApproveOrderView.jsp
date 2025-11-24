@@ -17,19 +17,20 @@
 <html>
 <head>
     <title>ApproveOrderView</title>
-    <link rel="stylesheet" href="Css/Warehouse.css">
+    <link rel="stylesheet" href="Css/WarehouseView.css">
 </head>
 <body>
 <header>
     WarehouseStaff <a href="logout" id="logout-button">Đăng xuất</a>
 </header>
 <div class="main">
-    <div class="sidebar">
-        <div class="item">
-            <a href="ApproveOrderView.jsp">Duyệt đơn</a>
-        </div>
-    </div>
-    <div class="content">
+    <aside class="sidebar">
+        <ul>
+            <li><a href="pending-order">Duyệt đơn</a></li>
+            <li><a href="approve-order">Xem đơn đã duyệt</a></li>
+        </ul>
+    </aside>
+    <section class="content">
         <%
             ArrayList<OnlineOrder> orderList = (ArrayList<OnlineOrder>) request.getAttribute("orderList");
             if (orderList != null) {
@@ -43,7 +44,7 @@
                 <input type="hidden" name="id" value="<%=order.getOrderId()%>">
                 <input type="hidden" name="customer-name" value="<%=order.getCustomerName()%>">
                 <input type="hidden" name="created-at" value="<%=order.getOrderDate()%>">
-                <button type="submit">Xem chi tiết</button>
+                <input type="submit" value="Xem chi tiết">
             </form>
         </div>
 
@@ -51,7 +52,7 @@
             }
         }
         %>
-    </div>
+    </section>
 </div>
 </body>
 </html>

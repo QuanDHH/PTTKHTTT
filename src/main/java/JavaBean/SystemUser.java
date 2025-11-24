@@ -1,6 +1,7 @@
 package JavaBean;
 
 public class SystemUser {
+    private int id;
     private String fullname;
     private String username;
     private String password;
@@ -8,6 +9,14 @@ public class SystemUser {
     private String dateofbirth;
     private String phonenumber;
     private String role;
+
+    public int  getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     public String getFullname() {
         return fullname;

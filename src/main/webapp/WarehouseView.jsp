@@ -9,7 +9,8 @@
 <html>
 <head>
     <title>WarehouseView</title>
-    <link rel="stylesheet" href="Css/Warehouse.css">
+    <link rel="stylesheet" href="Css/WarehouseView.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 <header>
@@ -17,9 +18,11 @@
 </header>
 <div class="main">
     <aside class="sidebar">
-        <div class="item">
-            <a href="pending-order">Duyệt đơn</a>
-        </div>
+        <ul>
+            <li><a href="pending-order">Duyệt đơn</a></li>
+            <li><a href="approve-order">Xem đơn đã duyệt</a></li>
+
+        </ul>
     </aside>
     <section class="content">
     </section>

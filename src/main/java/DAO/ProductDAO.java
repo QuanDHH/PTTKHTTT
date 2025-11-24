@@ -30,7 +30,7 @@ public class ProductDAO extends DAO{
                 product.setPrice(resultSet.getFloat("cost"));
                 product.setAmountStored(resultSet.getInt("amountStored"));
                 product.setDescription(resultSet.getString("description"));
-                product.setImg_url(resultSet.getString("img_url"));
+//                product.setImg_url(resultSet.getString("img_url"));
                 products.add(product);
             }
             return products;
@@ -51,7 +51,7 @@ public class ProductDAO extends DAO{
                 product.setPrice(resultSet.getFloat("cost"));
                 product.setAmountStored(resultSet.getInt("amountStored"));
                 product.setDescription(resultSet.getString("description"));
-                product.setImg_url(resultSet.getString("img_url"));
+//                product.setImg_url(resultSet.getString("img_url"));
             }
             return product;
         }
@@ -71,7 +71,7 @@ public class ProductDAO extends DAO{
                 product.setPrice(resultSet.getFloat("cost"));
                 product.setAmountStored(resultSet.getInt("amountStored"));
                 product.setDescription(resultSet.getString("description"));
-                product.setImg_url(resultSet.getString("img_url"));
+//                product.setImg_url(resultSet.getString("img_url"));
                 products.add(product);
             }
             return products;
